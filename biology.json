@@ -1,0 +1,1180 @@
+{
+  "rounds": [
+    {
+      "id": "17",
+      "name": "感覚器官（耳）",
+      "questions": [
+        {
+          "id": "r17q001",
+          "type": "一問一答",
+          "question": "音は通常、何の振動として耳に届く？",
+          "answer": "空気",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r17q002",
+          "type": "一問一答",
+          "question": "耳の入り口で音を集める部分は？",
+          "answer": "耳殻",
+          "distractors": [],
+          "explanation": "耳介ともいう。",
+          "image": ""
+        },
+        {
+          "id": "r17q003",
+          "type": "一問一答",
+          "question": "耳殻から鼓膜までの通り道は？",
+          "answer": "外耳道",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r17q004",
+          "type": "一問一答",
+          "question": "空気の振動を受けて震える膜は？",
+          "answer": "鼓膜",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r17q005",
+          "type": "一問一答",
+          "question": "中耳で鼓膜の振動を増幅して内耳に伝えるのは？",
+          "answer": "耳小骨",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r17q006",
+          "type": "一問一答",
+          "question": "内耳で振動を神経の信号に変える感覚細胞があるのは？",
+          "answer": "うずまき管",
+          "distractors": [],
+          "explanation": "蝸牛ともいう。",
+          "image": ""
+        },
+        {
+          "id": "r17q007",
+          "type": "一問一答",
+          "question": "音の情報を脳に伝える神経は？",
+          "answer": "聴神経",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r17q008",
+          "type": "選択",
+          "question": "頭の回転を感じ取るのは？",
+          "answer": "半規管",
+          "distractors": [
+            "前庭",
+            "耳管",
+            "耳小骨"
+          ],
+          "explanation": "半規管は回転の速さの変化を感じ取る。",
+          "image": ""
+        },
+        {
+          "id": "r17q009",
+          "type": "選択",
+          "question": "頭の傾きや直線方向の加速を感じ取るのは？",
+          "answer": "前庭",
+          "distractors": [
+            "半規管",
+            "鼓膜",
+            "耳殻"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r17q010",
+          "type": "複数選択",
+          "question": "内耳にある部位をすべて選ぼう。",
+          "answer": [
+            "前庭",
+            "半規管",
+            "うずまき管"
+          ],
+          "distractors": [
+            "耳小骨",
+            "外耳道"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r17q011",
+          "type": "並べ替え",
+          "question": "音を受けてから脳に伝わるまでの順に並べよう。",
+          "answer": [
+            "耳殻",
+            "外耳道",
+            "鼓膜",
+            "耳小骨",
+            "うずまき管",
+            "聴神経",
+            "脳"
+          ],
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r17q012",
+          "type": "選択",
+          "question": "図のAは中耳とのどの奥をつなぐ。名称は？",
+          "answer": "耳管",
+          "distractors": [
+            "外耳道",
+            "聴神経",
+            "半規管"
+          ],
+          "explanation": "エウスタキオ管ともいう。",
+          "image": "images/ear.svg"
+        },
+        {
+          "id": "r17q013",
+          "type": "選択",
+          "question": "飛行機の離着陸時、つばを飲むと耳の違和感が和らぐ理由は？",
+          "answer": "鼓膜の両側の気圧差が小さくなる",
+          "distractors": [
+            "耳小骨が音を増幅する",
+            "半規管の動きが止まる"
+          ],
+          "explanation": "つばを飲むと耳管が開きやすくなる。",
+          "image": ""
+        },
+        {
+          "id": "r17q014",
+          "type": "選択",
+          "question": "超音波を利用するコウモリが暗闇で獲物の位置を知る手がかりは？",
+          "answer": "自分が出した音の反射",
+          "distractors": [
+            "獲物の体温",
+            "周囲の気圧だけ"
+          ],
+          "explanation": "反射音が戻るまでの時間から距離がわかる。",
+          "image": ""
+        },
+        {
+          "id": "r17q015",
+          "type": "選択",
+          "question": "一般に、加齢によって聞き取りにくくなりやすいのは？",
+          "answer": "高い音",
+          "distractors": [
+            "低い音",
+            "すべて同じ割合"
+          ],
+          "explanation": "聞こえる音の範囲には個人差がある。",
+          "image": ""
+        },
+        {
+          "id": "r17q016",
+          "type": "選択",
+          "question": "耳の平衡感覚の異常と特に関係が深い症状は？",
+          "answer": "めまい",
+          "distractors": [
+            "動悸",
+            "物が二重に見えること"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r17q017",
+          "type": "並べ替え",
+          "question": "耳の区分を体の外側から順に並べよう。",
+          "answer": [
+            "外耳",
+            "中耳",
+            "内耳"
+          ],
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "name": "中枢神経・末梢神経",
+      "questions": [
+        {
+          "id": "r18q001",
+          "type": "複数選択",
+          "question": "中枢神経を構成するものをすべて選ぼう。",
+          "answer": [
+            "脳",
+            "脊髄"
+          ],
+          "distractors": [
+            "感覚神経",
+            "運動神経"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r18q002",
+          "type": "一問一答",
+          "question": "中枢と体の各部を結ぶ神経の総称は？",
+          "answer": "末梢神経",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r18q003",
+          "type": "一問一答",
+          "question": "感覚器官から中枢へ情報を伝える神経は？",
+          "answer": "感覚神経",
+          "distractors": [],
+          "explanation": "知覚神経ともいう。",
+          "image": ""
+        },
+        {
+          "id": "r18q004",
+          "type": "一問一答",
+          "question": "中枢から骨格筋に命令を伝える神経は？",
+          "answer": "運動神経",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r18q005",
+          "type": "一問一答",
+          "question": "意識せずに心臓や胃腸などの働きを調節する神経は？",
+          "answer": "自律神経",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r18q006",
+          "type": "複数選択",
+          "question": "自律神経の二つの系統を選ぼう。",
+          "answer": [
+            "交感神経",
+            "副交感神経"
+          ],
+          "distractors": [
+            "視神経",
+            "聴神経"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r18q007",
+          "type": "一問一答",
+          "question": "記憶・思考・判断や意識的な運動を担う脳の部位は？",
+          "answer": "大脳",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r18q008",
+          "type": "一問一答",
+          "question": "姿勢や体のバランスを保ち、運動を滑らかにするのは？",
+          "answer": "小脳",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r18q009",
+          "type": "選択",
+          "question": "体温調節や自律神経の調節を担う視床下部があるのは？",
+          "answer": "間脳",
+          "distractors": [
+            "延髄",
+            "小脳",
+            "中脳"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r18q010",
+          "type": "選択",
+          "question": "光に応じて瞳孔の大きさを変える反射の中枢は？",
+          "answer": "中脳",
+          "distractors": [
+            "小脳",
+            "間脳",
+            "延髄"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r18q011",
+          "type": "選択",
+          "question": "呼吸や心臓の働きを調節する中枢があるのは？",
+          "answer": "延髄",
+          "distractors": [
+            "大脳",
+            "小脳",
+            "中脳"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r18q012",
+          "type": "複数選択",
+          "question": "頭蓋骨を開かずに脳の内部構造を画像で調べられる方法を選ぼう。",
+          "answer": [
+            "MRI",
+            "CT"
+          ],
+          "distractors": [
+            "心電図",
+            "聴力検査"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r18q013",
+          "type": "選択",
+          "question": "脳死で回復不能になっている機能の範囲は？",
+          "answer": "脳幹を含む脳全体",
+          "distractors": [
+            "大脳だけ",
+            "小脳だけ",
+            "脊髄だけ"
+          ],
+          "explanation": "植物状態では脳幹の機能が残り、自発呼吸が可能な場合がある。",
+          "image": ""
+        },
+        {
+          "id": "r18q014",
+          "type": "一問一答",
+          "question": "脊髄を囲んで保護している骨の連なりは？",
+          "answer": "背骨（脊柱）",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "name": "神経細胞と反射",
+      "questions": [
+        {
+          "id": "r20q001",
+          "type": "一問一答",
+          "question": "神経細胞をカタカナでいうと？",
+          "answer": "ニューロン",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r20q002",
+          "type": "選択",
+          "question": "図のAのように枝分かれし、情報を受け取る部分は？",
+          "answer": "樹状突起",
+          "distractors": [
+            "細胞体",
+            "軸索",
+            "シナプス"
+          ],
+          "explanation": "",
+          "image": "images/nerve.svg"
+        },
+        {
+          "id": "r20q003",
+          "type": "選択",
+          "question": "図のBのように核を含む部分は？",
+          "answer": "細胞体",
+          "distractors": [
+            "軸索",
+            "樹状突起"
+          ],
+          "explanation": "",
+          "image": "images/nerve.svg"
+        },
+        {
+          "id": "r20q004",
+          "type": "選択",
+          "question": "図のCのように信号を遠くへ伝える長い突起は？",
+          "answer": "軸索",
+          "distractors": [
+            "樹状突起",
+            "細胞体"
+          ],
+          "explanation": "",
+          "image": "images/nerve.svg"
+        },
+        {
+          "id": "r20q005",
+          "type": "一問一答",
+          "question": "神経細胞どうしが情報を受け渡す接合部は？",
+          "answer": "シナプス",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r20q006",
+          "type": "並べ替え",
+          "question": "典型的な神経細胞で情報が進む順に並べよう。",
+          "answer": [
+            "樹状突起",
+            "細胞体",
+            "軸索",
+            "軸索の末端"
+          ],
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r20q007",
+          "type": "一問一答",
+          "question": "刺激に対し、意識的な判断を経ずに起こる決まった反応は？",
+          "answer": "反射",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r20q008",
+          "type": "複数選択",
+          "question": "反射の例をすべて選ぼう。",
+          "answer": [
+            "熱い物からとっさに手を引く",
+            "光で瞳孔が小さくなる"
+          ],
+          "distractors": [
+            "合図を聞いて走り出す",
+            "考えて答えを書く"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r20q009",
+          "type": "並べ替え",
+          "question": "熱い物から反射的に手を引く経路を並べよう。",
+          "answer": [
+            "皮膚の感覚器",
+            "感覚神経",
+            "脊髄",
+            "運動神経",
+            "筋肉"
+          ],
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r20q010",
+          "type": "選択",
+          "question": "手を引いた後で熱さを意識するのはなぜ？",
+          "answer": "脊髄から大脳にも情報が届くから",
+          "distractors": [
+            "筋肉が熱さを判断するから",
+            "運動神経だけで熱さを感じるから"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r20q011",
+          "type": "一問一答",
+          "question": "膝の下の腱を軽くたたくと脚が跳ね上がる反射は？",
+          "answer": "膝蓋腱反射",
+          "distractors": [],
+          "explanation": "しつがいけんはんしゃ。",
+          "image": ""
+        },
+        {
+          "id": "r20q012",
+          "type": "選択",
+          "question": "膝蓋腱反射のような伸張反射の役割は？",
+          "answer": "筋肉の急な伸びに抵抗し姿勢を保つ",
+          "distractors": [
+            "体温を下げる",
+            "筋肉を常にゆるめる"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r20q013",
+          "type": "計算",
+          "question": "膝→脊髄→膝の合計0.4 mを0.004秒で伝わった。平均の速さは？",
+          "answer": "100 m/s",
+          "distractors": [],
+          "explanation": "0.4 ÷ 0.004 ＝ 100。経路の合計なので2倍しない。",
+          "image": ""
+        },
+        {
+          "id": "r20q014",
+          "type": "計算",
+          "question": "目→脳→手の合計1.5 mを0.03秒で伝わった。平均の速さは？",
+          "answer": "50 m/s",
+          "distractors": [],
+          "explanation": "1.5 ÷ 0.03 ＝ 50。判断などの時間も含む経路全体の平均。",
+          "image": ""
+        },
+        {
+          "id": "r20q015",
+          "type": "計算",
+          "question": "平均80 m/sで1.6 mを伝わる時間は何秒？",
+          "answer": "0.02 秒",
+          "distractors": [],
+          "explanation": "1.6 ÷ 80 ＝ 0.02",
+          "image": ""
+        },
+        {
+          "id": "r20q016",
+          "type": "選択",
+          "question": "学習に伴って脳で起こる変化として適切なのは？",
+          "answer": "神経細胞間のつながりの強さが変わる",
+          "distractors": [
+            "染色体の数が増える",
+            "脳の細胞がすべて同時に分裂する"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r20q017",
+          "type": "並べ替え",
+          "question": "目でボールを見て、意識して手を動かすまでの順序は？",
+          "answer": [
+            "目",
+            "感覚神経",
+            "大脳で判断",
+            "運動神経",
+            "手の筋肉"
+          ],
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "name": "骨格と筋肉",
+      "questions": [
+        {
+          "id": "r21q001",
+          "type": "一問一答",
+          "question": "骨と骨がつながり、腕の曲げ伸ばしなどができる部分は？",
+          "answer": "関節",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r21q002",
+          "type": "一問一答",
+          "question": "筋肉の力を骨に伝える丈夫な組織は？",
+          "answer": "けん（腱）",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r21q003",
+          "type": "一問一答",
+          "question": "関節で骨と骨をつなぎ、安定させる組織は？",
+          "answer": "靱帯（じんたい）",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r21q004",
+          "type": "複数選択",
+          "question": "骨格の働きをすべて選ぼう。",
+          "answer": [
+            "体を支える",
+            "内臓を守る",
+            "運動の支点になる"
+          ],
+          "distractors": [
+            "筋肉のように収縮する"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r21q005",
+          "type": "選択",
+          "question": "肘を曲げるとき、主に縮むのは？",
+          "answer": "上腕二頭筋",
+          "distractors": [
+            "上腕三頭筋",
+            "両方が同じ力で縮む"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r21q006",
+          "type": "選択",
+          "question": "肘を伸ばすとき、主に縮むのは？",
+          "answer": "上腕三頭筋",
+          "distractors": [
+            "上腕二頭筋",
+            "両方がゆるむ"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r21q007",
+          "type": "一問一答",
+          "question": "逆向きの運動をする筋肉の組を何という？",
+          "answer": "拮抗筋",
+          "distractors": [],
+          "explanation": "筋肉は縮んで骨を引くため、逆向きに引く筋肉も必要になる。",
+          "image": ""
+        },
+        {
+          "id": "r21q008",
+          "type": "並べ替え",
+          "question": "図で支点・力点・作用点にあたる順に選ぼう。",
+          "answer": [
+            "肘",
+            "腱が前腕の骨につく位置",
+            "手の荷物"
+          ],
+          "distractors": [],
+          "explanation": "",
+          "image": "images/arm.svg"
+        },
+        {
+          "id": "r21q009",
+          "type": "選択",
+          "question": "図で手の荷物を支えるのに筋肉に大きな力が必要な理由は？",
+          "answer": "筋肉が引く位置が肘に近いから",
+          "distractors": [
+            "荷物が肘に近いから",
+            "前腕の骨が2本だから"
+          ],
+          "explanation": "肘から力点までの距離が短いほど、同じ荷物を支えるのに大きな力が必要。",
+          "image": "images/arm.svg"
+        },
+        {
+          "id": "r21q010",
+          "type": "選択",
+          "question": "関節をつくる骨の端が太いことの利点は？",
+          "answer": "力を広い面に分散できる",
+          "distractors": [
+            "骨が縮みやすくなる",
+            "筋肉が不要になる"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r21q011",
+          "type": "選択",
+          "question": "前腕に橈骨と尺骨の2本があることで可能になる動きは？",
+          "answer": "手のひらを上下に返す",
+          "distractors": [
+            "指を曲げる",
+            "肩をすくめる"
+          ],
+          "explanation": "橈骨が尺骨に対して回転する。",
+          "image": ""
+        },
+        {
+          "id": "r21q012",
+          "type": "選択",
+          "question": "直立二足歩行で腰に負担がかかりやすい理由は？",
+          "answer": "上半身の重さを腰で支えるから",
+          "distractors": [
+            "前腕の骨が2本だから",
+            "腰には筋肉がないから"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r21q013",
+          "type": "選択",
+          "question": "肘を曲げるとき、上腕二頭筋と対になる上腕三頭筋は基本的にどうなる？",
+          "answer": "ゆるんで伸びる",
+          "distractors": [
+            "縮んで短くなる",
+            "骨から離れる"
+          ],
+          "explanation": "",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "name": "体細胞分裂",
+      "questions": [
+        {
+          "id": "r22q001",
+          "type": "一問一答",
+          "question": "体の成長などのために、元の細胞と同じ染色体数の細胞をつくる分裂は？",
+          "answer": "体細胞分裂",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r22q002",
+          "type": "一問一答",
+          "question": "分裂期と次の分裂期の間の時期を何という？",
+          "answer": "間期",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r22q003",
+          "type": "一問一答",
+          "question": "間期に複製される物質は？",
+          "answer": "DNA",
+          "distractors": [],
+          "explanation": "分裂に備えてDNA量が2倍になる。",
+          "image": ""
+        },
+        {
+          "id": "r22q004",
+          "type": "並べ替え",
+          "question": "分裂期を時間順に並べよう。",
+          "answer": [
+            "前期",
+            "中期",
+            "後期",
+            "終期"
+          ],
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r22q005",
+          "type": "選択",
+          "question": "図のように染色体が中央に並ぶ時期は？",
+          "answer": "中期",
+          "distractors": [
+            "前期",
+            "後期",
+            "終期"
+          ],
+          "explanation": "",
+          "image": "images/middle.svg"
+        },
+        {
+          "id": "r22q006",
+          "type": "選択",
+          "question": "図のように分かれた染色体が両極へ移動する時期は？",
+          "answer": "後期",
+          "distractors": [
+            "前期",
+            "中期",
+            "終期"
+          ],
+          "explanation": "",
+          "image": "images/late.svg"
+        },
+        {
+          "id": "r22q007",
+          "type": "選択",
+          "question": "前期に起こる変化は？",
+          "answer": "染色体が凝縮して見えやすくなる",
+          "distractors": [
+            "細胞板が完成する",
+            "二つの核ができる"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r22q008",
+          "type": "選択",
+          "question": "終期に起こる変化は？",
+          "answer": "分かれた染色体の周りに核膜ができる",
+          "distractors": [
+            "染色体が中央に並ぶ",
+            "DNAの複製が始まる"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r22q009",
+          "type": "一問一答",
+          "question": "植物細胞で中央にでき、細胞を二つに仕切る構造は？",
+          "answer": "細胞板",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r22q010",
+          "type": "選択",
+          "question": "動物細胞の細胞質はどのように分かれる？",
+          "answer": "外側からくびれる",
+          "distractors": [
+            "中央に細胞板ができる",
+            "細胞壁が伸びる"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r22q011",
+          "type": "複数選択",
+          "question": "多細胞生物の成長に関わる変化をすべて選ぼう。",
+          "answer": [
+            "細胞の数が増える",
+            "個々の細胞が大きくなる"
+          ],
+          "distractors": [
+            "細胞ごとの染色体数が増え続ける"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r22q012",
+          "type": "選択",
+          "question": "タマネギの根で分裂中の細胞が特に多い場所は？",
+          "answer": "根の先端より少し内側の成長点",
+          "distractors": [
+            "根毛が密集する部分",
+            "根の最先端の根冠"
+          ],
+          "explanation": "根冠は成長点を保護する。",
+          "image": ""
+        },
+        {
+          "id": "r22q013",
+          "type": "選択",
+          "question": "動物で細胞分裂が盛んな例は？",
+          "answer": "発生初期の胚",
+          "distractors": [
+            "成熟した赤血球（ヒト）",
+            "成熟した神経細胞"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r22q014",
+          "type": "計算",
+          "question": "1個の細胞がすべて2時間ごとに分裂する。24時間後の細胞数は？",
+          "answer": "4096 個",
+          "distractors": [],
+          "explanation": "24 ÷ 2 ＝ 12回。2の12乗 ＝ 4096個。",
+          "image": ""
+        },
+        {
+          "id": "r22q015",
+          "type": "計算",
+          "question": "最初に3個あり、すべての細胞が同時に4回分裂した。合計は？",
+          "answer": "48 個",
+          "distractors": [],
+          "explanation": "3 × 2の4乗 ＝ 48個。",
+          "image": ""
+        },
+        {
+          "id": "r22q016",
+          "type": "計算",
+          "question": "染色体が12本の細胞が体細胞分裂した。娘細胞1個の染色体数は？",
+          "answer": "12 本",
+          "distractors": [],
+          "explanation": "複製したDNAを均等に分けるので元と同数。",
+          "image": ""
+        },
+        {
+          "id": "r22q017",
+          "type": "選択",
+          "question": "分裂時に長いDNAが凝縮する利点は？",
+          "answer": "絡まりにくく均等に分けやすい",
+          "distractors": [
+            "遺伝情報を消せる",
+            "DNAの量を減らせる"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r22q018",
+          "type": "選択",
+          "question": "皮膚の細胞だけに起きたDNAの変化が通常は子に伝わらない理由は？",
+          "answer": "精子や卵のDNAには反映されないから",
+          "distractors": [
+            "変化は必ず元に戻るから",
+            "皮膚にDNAがないから"
+          ],
+          "explanation": "進化は遺伝する変化が世代を重ねて集団に広がることなどで起こる。",
+          "image": ""
+        },
+        {
+          "id": "r22q019",
+          "type": "選択",
+          "question": "動物で体の各所に分裂できる細胞がある利点は？",
+          "answer": "傷んだ組織をその場所で補える",
+          "distractors": [
+            "全細胞が永久に分裂できる",
+            "傷が一切できない"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r22q020",
+          "type": "選択",
+          "question": "図の時期のすぐ次に起こる変化は？",
+          "answer": "染色体が分かれて両極へ移動する",
+          "distractors": [
+            "核の中でDNAを複製する",
+            "染色体が初めて見え始める"
+          ],
+          "explanation": "中期の次は後期。",
+          "image": "images/middle.svg"
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "name": "DNAと染色体",
+      "questions": [
+        {
+          "id": "r23q001",
+          "type": "一問一答",
+          "question": "DNAの日本語名は？",
+          "answer": "デオキシリボ核酸",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r23q002",
+          "type": "一問一答",
+          "question": "DNAの2本の鎖がねじれ合った構造を何という？",
+          "answer": "二重らせん構造",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r23q003",
+          "type": "選択",
+          "question": "図の？に入る塩基は？",
+          "answer": "T",
+          "distractors": [
+            "A",
+            "G",
+            "C"
+          ],
+          "explanation": "DNAではAとT、GとCが対になる。",
+          "image": "images/dna.svg"
+        },
+        {
+          "id": "r23q004",
+          "type": "選択",
+          "question": "DNAの片方の鎖が上からACGT。向かい側の鎖を上から読むと？",
+          "answer": "TGCA",
+          "distractors": [
+            "ACGT",
+            "GTAC",
+            "TCGA"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r23q005",
+          "type": "一問一答",
+          "question": "DNAの複製で、新しい二重らせんに元の鎖が1本ずつ残るしくみは？",
+          "answer": "半保存的複製",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r23q006",
+          "type": "一問一答",
+          "question": "遺伝子の本体となる物質は？",
+          "answer": "DNA",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r23q007",
+          "type": "選択",
+          "question": "DNAと遺伝子の関係として適切なのは？",
+          "answer": "DNAのうち特定の働きに関わる情報をもつ部分が遺伝子",
+          "distractors": [
+            "遺伝子という物質が集まってDNAになる",
+            "DNAと遺伝子は常に同じ範囲を指す"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r23q008",
+          "type": "複数選択",
+          "question": "染色体を構成する主な物質を二つ選ぼう。",
+          "answer": [
+            "DNA",
+            "タンパク質"
+          ],
+          "distractors": [
+            "デンプン",
+            "脂肪"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r23q009",
+          "type": "計算",
+          "question": "ヒトの通常の体細胞の核にある染色体の本数は？",
+          "answer": "46 本",
+          "distractors": [],
+          "explanation": "23対で46本。",
+          "image": ""
+        },
+        {
+          "id": "r23q010",
+          "type": "一問一答",
+          "question": "父と母から1本ずつ受け継いだ、対応する染色体の組を何という？",
+          "answer": "相同染色体",
+          "distractors": [],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r23q011",
+          "type": "選択",
+          "question": "ヒトの通常の体細胞で男女の染色体の総数は？",
+          "answer": "同じ",
+          "distractors": [
+            "男性が1本多い",
+            "女性が1本多い"
+          ],
+          "explanation": "典型的な性染色体の組合せはXXとXY。どちらも2本。",
+          "image": ""
+        },
+        {
+          "id": "r23q012",
+          "type": "選択",
+          "question": "同じ人の皮膚の細胞と神経細胞で、基本的に共通するのは？",
+          "answer": "もっている遺伝子の組合せ",
+          "distractors": [
+            "働いている遺伝子のすべて",
+            "細胞の形"
+          ],
+          "explanation": "働く遺伝子の違いが細胞の形や機能の違いにつながる。",
+          "image": ""
+        },
+        {
+          "id": "r23q013",
+          "type": "選択",
+          "question": "同じ人の核のある皮膚細胞と神経細胞。DNA複製前の核のDNA量は？",
+          "answer": "ほぼ等しい",
+          "distractors": [
+            "神経細胞が必ず2倍",
+            "皮膚細胞が必ず2倍"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r23q014",
+          "type": "選択",
+          "question": "多くの細胞で染色体が1本ずつ見分けにくいのはなぜ？",
+          "answer": "間期にはDNAがほどけて広がっているから",
+          "distractors": [
+            "分裂期以外はDNAが消えるから",
+            "分裂期だけ遺伝子ができるから"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r23q015",
+          "type": "複数選択",
+          "question": "染色体について正しい文をすべて選ぼう。",
+          "answer": [
+            "生物の種類によって本数が異なる",
+            "1本多くても体に影響することがある"
+          ],
+          "distractors": [
+            "進化するほど必ず本数が増える",
+            "体細胞分裂で本数が半減する"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r23q016",
+          "type": "選択",
+          "question": "DNA鑑定で個人の識別に利用するのは？",
+          "answer": "DNAの塩基配列の個人差",
+          "distractors": [
+            "体細胞の染色体の総数",
+            "細胞の大きさ"
+          ],
+          "explanation": "",
+          "image": ""
+        },
+        {
+          "id": "r23q017",
+          "type": "一問一答",
+          "question": "微生物にヒトのインスリンの遺伝子を導入して生産させる技術は？",
+          "answer": "遺伝子組換え",
+          "distractors": [],
+          "explanation": "インスリンは血糖値を下げるホルモン。",
+          "image": ""
+        },
+        {
+          "id": "r23q018",
+          "type": "選択",
+          "question": "遺伝子を直接観察できなくても、その存在を推定できる手がかりは？",
+          "answer": "親から子への形質の伝わり方の規則性",
+          "distractors": [
+            "体の大きさだけ",
+            "細胞の総数だけ"
+          ],
+          "explanation": "メンデルは交配結果から遺伝を担う因子を推定した。",
+          "image": ""
+        },
+        {
+          "id": "r23q019",
+          "type": "選択",
+          "question": "図でGと対になっている塩基の名前は？",
+          "answer": "シトシン",
+          "distractors": [
+            "チミン",
+            "アデニン",
+            "グアニン"
+          ],
+          "explanation": "Cはシトシン、Gはグアニン。",
+          "image": "images/dna.svg"
+        }
+      ]
+    }
+  ]
+}
